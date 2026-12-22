@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Barbearia Traço — corte e barba com atenção a cada detalhe.">
+<title>Traço — Barbearia</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("traco-theme")==="light"?"light":"dark"}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="#inicio" aria-label="Traço, início"><span class="brand-mark">T<span>.</span></span><span class="brand-type">TRAÇO<small>BARBEARIA</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Abrir menu"><span class="menu-icon" aria-hidden="true"></span></button>
+    <nav id="navlinks" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#sobre">A barbearia</a><a href="#equipe">Equipe</a><a href="#horarios">Horários</a></nav>
+    <div class="nav-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema claro" title="Ativar tema claro"><span class="theme-sun" aria-hidden="true">☀</span><span class="theme-moon" aria-hidden="true">☾</span></button><button class="btn nav-book" data-book>Agendar horário</button></div>
+  </div>
+</header>
+<main id="inicio">
+<section class="hero">
+  <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+    <source src="assets/hero-video.mp4" type="video/mp4">
+  </video>
+  <div class="hero-inner container">
+    <div class="hero-content">
+      <p class="eyebrow"><span></span> Barbearia contemporânea</p>
+      <h1>Estilo que<br>faz <em>a diferença.</em></h1>
+      <p class="hero-copy">Precisão no corte, tradição na barba e cuidado em cada detalhe. Um espaço para renovar seu estilo, no seu tempo.</p>
+      <div class="hero-actions"><button class="btn btn-large" data-book>Agende seu horário</button><a class="text-link" href="#servicos">Conheça os serviços</a></div>
+      <div class="hero-info"><span class="open-dot"></span> Terça a sábado · 09h–19h</div>
+    </div>
+  </div>
+</section>
+<section class="strip"><div class="container strip-inner"><p>Cortes personalizados</p><p>Barba e acabamento</p><p>Atendimento com hora marcada</p></div></section>
+<section class="section container" id="servicos">
+  <div class="section-head"><div><p class="eyebrow">O que fazemos</p><h2>O seu estilo.<br><em>O nosso traço.</em></h2></div><p>Do clássico ao contemporâneo, serviços pensados para o seu dia a dia.</p></div>
+  <div class="services">
+    <article class="service"><div class="service-top"><span class="service-icon">✂</span><span class="duration">40 min</span></div><h3>Corte de cabelo</h3><p>Corte personalizado, lavagem e finalização de acordo com seu estilo.</p><div class="service-bottom"><strong>R$ 45</strong><button class="subtle" data-book="Corte de cabelo">Agendar</button></div></article>
+    <article class="service"><div class="service-top"><span class="service-icon">☰</span><span class="duration">30 min</span></div><h3>Barba</h3><p>Modelagem, acabamento preciso e cuidado com a pele.</p><div class="service-bottom"><strong>R$ 30</strong><button class="subtle" data-book="Barba">Agendar</button></div></article>
+    <article class="service featured"><div class="service-top"><span class="service-icon">✦</span><span class="duration">60 min</span></div><h3>Corte + barba</h3><p>A experiência completa, com corte e barba em um único atendimento.</p><div class="service-bottom"><strong>R$ 65</strong><button class="subtle" data-book="Corte + barba">Agendar</button></div></article>
+    <article class="service"><div class="service-top"><span class="service-icon">◇</span><span class="duration">15 min</span></div><h3>Acabamento</h3><p>Contornos e retoques para manter o corte sempre alinhado.</p><div class="service-bottom"><strong>R$ 20</strong><button class="subtle" data-book="Acabamento">Agendar</button></div></article>
+  </div>
+</section>
+<section class="about" id="sobre">
+  <div class="container about-grid"><div class="about-photo" role="img" aria-label="Barbeiro atendendo em um ambiente acolhedor"></div><div class="about-content"><p class="eyebrow">Nossa essência</p><h2>Mais do que<br>um <em>bom corte.</em></h2><p>A Traço nasceu de uma ideia simples: transformar a ida à barbearia em um momento para você. Aqui, cada atendimento começa com uma conversa e termina com atenção aos detalhes.</p><p>Unimos técnicas clássicas e tendências atuais em um ambiente acolhedor, onde conforto e precisão andam juntos.</p><a class="text-link" href="#equipe">Conheça a equipe</a></div></div>
+</section>
+<section class="section container" id="equipe">
+  <div class="section-head"><div><p class="eyebrow">Quem faz acontecer</p><h2>Conheça <em>nossa equipe.</em></h2></div><p>Profissionais com estilos diferentes e o mesmo cuidado com cada atendimento.</p></div>
+  <div class="team">
+    <article><div class="portrait p1" role="img" aria-label="Retrato de Rafael"></div><h3>Rafael Costa</h3><p>Cortes clássicos e tesoura</p><button class="subtle" data-barber="Rafael Costa">Agendar com Rafael</button></article>
+    <article><div class="portrait p2" role="img" aria-label="Retrato de Lucas"></div><h3>Lucas Almeida</h3><p>Degradê e cortes modernos</p><button class="subtle" data-barber="Lucas Almeida">Agendar com Lucas</button></article>
+    <article><div class="portrait p3" role="img" aria-label="Retrato de Diego"></div><h3>Diego Santos</h3><p>Barba e acabamento</p><button class="subtle" data-barber="Diego Santos">Agendar com Diego</button></article>
+  </div>
+</section>
+<section class="visit" id="horarios"><div class="container visit-grid"><div><p class="eyebrow">Planeje sua visita</p><h2>Seu próximo corte<br><em>começa aqui.</em></h2><p>Escolha um serviço, profissional e horário para montar seu pedido de agendamento.</p><button class="btn btn-large" data-book>Agendar horário</button></div><div class="hours"><h3>Horário de funcionamento</h3><div><span>Segunda-feira</span><span>Fechado</span></div><div><span>Terça a sexta</span><strong>09h – 19h</strong></div><div><span>Sábado</span><strong>09h – 19h</strong></div><div><span>Domingo</span><span>Fechado</span></div></div></div></section>
+</main>
+<footer><div class="container footer-inner"><a class="brand" href="#inicio"><span class="brand-mark">T<span>.</span></span><span class="brand-type">TRAÇO<small>BARBEARIA</small></span></a><p>© Traço Barbearia</p><a class="text-link" href="#inicio">Voltar ao topo</a></div></footer>
+<dialog id="booking"><div class="dialog-head"><div><p class="eyebrow">Traço Barbearia</p><h2>Seu agendamento</h2></div><button type="button" class="close" aria-label="Fechar" id="close">×</button></div>
+<form id="booking-form"><label>Serviço<select id="service" required><option value="">Selecione um serviço</option><option>Corte de cabelo</option><option>Barba</option><option>Corte + barba</option><option>Acabamento</option></select></label><label>Profissional<select id="barber"><option>Qualquer profissional</option><option>Rafael Costa</option><option>Lucas Almeida</option><option>Diego Santos</option></select></label><div class="form-row"><label>Data<input type="date" id="date" required></label><label>Horário<select id="time" required><option value="">Selecione</option></select></label></div><p id="booking-error" role="alert"></p><p id="estimate" class="estimate">Selecione o serviço para ver o valor.</p><button class="btn full" type="submit">Preparar pedido</button><p class="demo-note">A disponibilidade deve ser confirmada pela barbearia.</p></form>
+<div id="confirmation" hidden><h3>Pedido preparado!</h3><p>Copie sua solicitação e envie para a barbearia para confirmar a disponibilidade.</p><pre id="summary"></pre><button class="btn full" id="copy">Copiar mensagem</button><button class="subtle full" id="back">Alterar dados</button><p class="demo-note" id="copy-status" role="status"></p></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
