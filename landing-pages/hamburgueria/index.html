@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Ponto Smash — smash burgers e fritas. Explore o cardápio e monte seu pedido."><title>Ponto Smash — Hamburgueria</title><link rel="stylesheet" href="style.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Ponto Smash — smash burgers e fritas. Explore o cardápio e faça seu pedido pelo app."><title>Ponto Smash — Hamburgueria</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header class="header"><div class="wrap nav">
 <a class="logo" href="#inicio" aria-label="Ponto Smash, início">PONTO<span>SMASH<span class="dot">.</span></span></a>
 <button class="mobile-menu" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
 <nav id="nav-links" aria-label="Navegação principal"><a href="#cardapio">Cardápio</a><a href="#combos">Combos</a><a href="#sobre">Nossa chapa</a><a href="#horarios">Horários</a></nav>
-<button class="cart-button" id="cart-open" type="button"><span class="bag" aria-hidden="true"></span> Meu pedido <span id="cart-count">0</span></button>
+<a class="app-button" href="#app"><span class="phone-icon" aria-hidden="true"></span> Baixe o app</a>
 </div></header>
 <main id="inicio">
 <section class="hero" id="campaign" data-campaign="smash">
@@ -15,23 +15,47 @@
       <p class="kicker" id="campaign-kicker">HAMBURGUERIA ARTESANAL</p>
       <h1 id="campaign-title"><span>SMASH</span><br>QUE BATE<br><em>FORTE.</em></h1>
       <p class="intro" id="campaign-description">Carne prensada na chapa, queijo derretido e pão brioche tostado. O sabor que vai direto ao ponto.</p>
-      <div class="hero-actions"><a href="#cardapio" class="btn primary" id="campaign-cta">Ver cardápio</a><button type="button" class="btn hero-order" id="campaign-order" hidden>Adicionar combo</button></div>
+      <div class="hero-actions"><a href="#app" class="btn primary" id="campaign-cta">Peça pelo app</a><a href="#cardapio" class="btn hero-secondary">Ver cardápio</a></div>
     </div>
     <div class="hero-photo" id="campaign-photo"><div class="hero-orbit" aria-hidden="true"></div><img id="campaign-image" src="assets/burger-float.webp" alt="Hambúrguer duplo com queijo, picles e pão brioche"><div class="hero-price" id="campaign-price" hidden><small>COMBO</small><strong>R$ 44,90</strong></div></div>
   </div>
   <div class="wrap campaign-controls"><div class="campaign-tabs" role="group" aria-label="Destaques do cardápio"><button type="button" class="campaign-tab active" data-campaign-tab="smash" aria-pressed="true"><span></span> Smash da casa</button><button type="button" class="campaign-tab" data-campaign-tab="combo" aria-pressed="false"><span></span> Combo da chapa</button></div><p class="hours-tag">Terça a domingo <span></span> 18h–23h</p></div>
 </section>
 <section class="marquee"><div class="wrap marquee-inner"><span>CHAPA QUENTE</span><span class="star">✳</span><span>QUEIJO DERRETIDO</span><span class="star">✳</span><span>MUITO SABOR</span></div></section>
+<section class="app-section" id="app">
+  <div class="wrap app-layout">
+    <div class="app-visual reveal" aria-hidden="true">
+      <div class="app-halo"></div>
+      <div class="phone-mockup">
+        <div class="phone-camera"></div>
+        <div class="phone-screen">
+          <div class="phone-top"><span class="phone-brand">PONTO<br>SMASH<span>.</span></span><span class="phone-menu">☰</span></div>
+          <p class="phone-welcome">Bateu a fome?</p>
+          <div class="phone-banner"><span>SMASH<br>QUE BATE<br><em>FORTE.</em></span><img src="assets/burger-float.webp" alt="" loading="lazy"></div>
+          <div class="phone-categories"><span>Cardápio</span><span>Combos</span></div>
+          <div class="phone-product"><div class="phone-food p0"></div><div><strong>Classic Smash</strong><small>R$ 24,90</small></div></div>
+          <div class="phone-product"><div class="phone-food p4"></div><div><strong>Combo da Chapa</strong><small>R$ 44,90</small></div></div>
+          <div class="phone-app-cta">Fazer pedido</div>
+        </div>
+      </div>
+    </div>
+    <div class="app-copy reveal">
+      <p class="kicker">APP PONTO SMASH</p>
+      <h2>SEU SMASH.<br>NA PALMA<br>DA <span>MÃO.</span></h2>
+      <p>Explore o cardápio, escolha seus favoritos e faça seu pedido direto pelo aplicativo da Ponto Smash.</p>
+      <ul class="app-benefits"><li><span aria-hidden="true">✓</span> Cardápio e combos</li><li><span aria-hidden="true">✓</span> Personalize seu pedido</li><li><span aria-hidden="true">✓</span> Peça sem sair de casa</li></ul>
+      <div class="app-availability" id="app-download"><span class="phone-icon" aria-hidden="true"></span><span><strong>App em breve</strong><small>Os links de download estarão disponíveis aqui.</small></span></div>
+    </div>
+  </div>
+</section>
 <section class="section wrap" id="cardapio">
-<div class="section-top reveal"><div><p class="kicker">O CARDÁPIO</p><h2>ESCOLHA SEU <span>FAVORITO.</span></h2></div><p>Smash, frango crocante, fritas e combos. Monte seu pedido com o que mais gosta.</p></div>
+<div class="section-top reveal"><div><p class="kicker">O CARDÁPIO</p><h2>ESCOLHA SEU <span>FAVORITO.</span></h2></div><p>Smash, frango crocante, fritas e combos. Escolha seu favorito e peça pelo app.</p></div>
 <div class="filters" role="group" aria-label="Filtrar cardápio"><button type="button" class="filter active" data-filter="all" aria-pressed="true">Tudo</button><button type="button" class="filter" data-filter="burger" aria-pressed="false">Smash burgers</button><button type="button" class="filter" data-filter="combo" aria-pressed="false">Combos</button><button type="button" class="filter" data-filter="side" aria-pressed="false">Acompanhamentos</button></div>
 <div class="products" id="products"></div>
 </section>
-<section class="combo-section" id="combos"><div class="wrap combo-layout reveal"><div class="combo-visual"><img src="assets/combo.webp" alt="Double Bacon acompanhado de uma porção de batatas fritas" loading="lazy"></div><div class="combo-copy"><p class="kicker">COMBO DA CHAPA</p><h2>O DUPLO<br>COM <span>FRITAS.</span></h2><p>Double Bacon + fritas da casa. A combinação completa para sua próxima pedida.</p><div class="combo-price"><s>R$ 49,80</s><strong>R$ 44,90</strong></div><button class="btn primary" type="button" id="combo-add">Adicionar ao pedido</button></div></div></section>
-<section id="sobre" class="about"><div class="wrap about-layout reveal"><div class="about-image"><img src="assets/grill.jpg" alt="Smash burgers sendo preparados na chapa quente" loading="lazy"></div><div class="about-content"><p class="kicker">NOSSA CHAPA</p><h2>O SABOR<br>VEM DA <span>CHAPA.</span></h2><p>O segredo está nos detalhes: carne prensada na chapa, crosta dourada, queijo derretido e pão tostado na hora. Uma combinação direta ao ponto.</p><a class="btn light" href="#cardapio">Escolher meu smash</a></div></div></section>
-<section id="horarios" class="section wrap visit reveal"><div><p class="kicker">HORÁRIOS</p><h2>BATEU A <span>FOME?</span></h2><p>Confira nosso horário e monte seu pedido.</p><a href="#cardapio" class="btn primary">Montar pedido</a></div><div class="schedule"><h3>Funcionamento</h3><div><span>Segunda-feira</span><strong>Fechado</strong></div><div><span>Terça a quinta</span><strong>18h – 23h</strong></div><div><span>Sexta a domingo</span><strong>18h – 23h</strong></div></div></section>
+<section class="combo-section" id="combos"><div class="wrap combo-layout reveal"><div class="combo-visual"><img src="assets/combo.webp" alt="Double Bacon acompanhado de uma porção de batatas fritas" loading="lazy"></div><div class="combo-copy"><p class="kicker">COMBO DA CHAPA</p><h2>O DUPLO<br>COM <span>FRITAS.</span></h2><p>Double Bacon + fritas da casa. A combinação completa para sua próxima pedida.</p><div class="combo-price"><s>R$ 49,80</s><strong>R$ 44,90</strong></div><a class="btn primary" href="#app">Peça pelo app</a></div></div></section>
+<section id="sobre" class="about"><div class="wrap about-layout reveal"><div class="about-image"><img src="assets/grill.jpg" alt="Smash burgers sendo preparados na chapa quente" loading="lazy"></div><div class="about-content"><p class="kicker">NOSSA CHAPA</p><h2>O SABOR<br>VEM DA <span>CHAPA.</span></h2><p>O segredo está nos detalhes: carne prensada na chapa, crosta dourada, queijo derretido e pão tostado na hora. Uma combinação direta ao ponto.</p><a class="btn light" href="#app">Peça pelo app</a></div></div></section>
+<section id="horarios" class="section wrap visit reveal"><div><p class="kicker">HORÁRIOS</p><h2>BATEU A <span>FOME?</span></h2><p>Confira nosso horário e faça seu pedido pelo aplicativo.</p><a href="#app" class="btn primary">Peça pelo app</a></div><div class="schedule"><h3>Funcionamento</h3><div><span>Segunda-feira</span><strong>Fechado</strong></div><div><span>Terça a quinta</span><strong>18h – 23h</strong></div><div><span>Sexta a domingo</span><strong>18h – 23h</strong></div></div></section>
 </main>
-<footer><div class="wrap footer-layout"><a class="logo" href="#inicio">PONTO<span>SMASH<span class="dot">.</span></span></a><p>© Ponto Smash Hamburgueria</p><div class="footer-links"><a href="#cardapio">Cardápio</a><a href="#combos">Combos</a><a href="#horarios">Horários</a></div><a href="#inicio">Voltar ao topo</a></div></footer>
-<dialog id="cart-dialog"><div class="drawer-head"><div><p class="kicker">PONTO SMASH</p><h2>Seu pedido</h2></div><button class="close" id="cart-close" aria-label="Fechar pedido" type="button">×</button></div><div id="cart-items"></div><div class="cart-total"><span>Total estimado</span><strong id="cart-total">R$ 0,00</strong></div><label class="notes-label" for="notes">Observações (opcional)</label><textarea id="notes" placeholder="Ex.: sem cebola" rows="2"></textarea><button class="btn primary full" id="prepare" type="button">Preparar pedido</button><div id="order-result" hidden><p>Copie a mensagem para solicitar e confirmar seu pedido com a hamburgueria.</p><pre id="order-text"></pre><button class="btn full light" type="button" id="copy">Copiar mensagem</button><p id="copy-status" role="status"></p></div><p class="small-note">Nenhum pagamento ou envio é realizado por aqui.</p></dialog>
-<div id="toast" role="status" aria-live="polite"></div>
+<footer><div class="wrap footer-layout"><a class="logo" href="#inicio">PONTO<span>SMASH<span class="dot">.</span></span></a><p>© Ponto Smash Hamburgueria</p><div class="footer-links"><a href="#app">App</a><a href="#cardapio">Cardápio</a><a href="#combos">Combos</a><a href="#horarios">Horários</a></div><a href="#inicio">Voltar ao topo</a></div></footer>
 <script src="script.js"></script></body></html>
