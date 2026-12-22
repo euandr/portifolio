@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Ponto Smash — smash burgers e fritas. Explore o cardápio e monte seu pedido."><title>Ponto Smash — Hamburgueria</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="header"><div class="wrap nav">
+<a class="logo" href="#inicio" aria-label="Ponto Smash, início">PONTO<span>SMASH<span class="dot">.</span></span></a>
+<button class="mobile-menu" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+<nav id="nav-links" aria-label="Navegação principal"><a href="#cardapio">Cardápio</a><a href="#sobre">Nossa chapa</a><a href="#horarios">Horários</a></nav>
+<button class="cart-button" id="cart-open" type="button"><span class="bag" aria-hidden="true"></span> Meu pedido <span id="cart-count">0</span></button>
+</div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap hero-layout"><div class="hero-copy"><p class="kicker"><span></span> DA CHAPA DIRETO PRA VOCÊ</p><h1>O sabor<br>bate<span> forte.</span></h1><p class="intro">Carne na chapa quente, queijo derretido e pão tostado. O smash do jeito que tem que ser.</p><a href="#cardapio" class="btn primary">Ver cardápio</a><p class="hours-tag"><span>●</span> Terça a domingo, 18h às 23h</p></div><div class="hero-photo"><img src="assets/hero.jpg" alt="Hambúrguer duplo com queijo derretido, picles e pão tostado"><div class="hero-caption"><span>Direto da chapa</span><strong>Double Smash</strong></div></div></div></section>
+<section class="marquee"><div class="wrap marquee-inner"><span>CHAPA QUENTE</span><span class="star">✳</span><span>QUEIJO DERRETIDO</span><span class="star">✳</span><span>MUITO SABOR</span></div></section>
+<section class="section wrap" id="cardapio">
+<div class="section-top"><div><p class="kicker">O CARDÁPIO</p><h2>Qual vai ser<br>o seu <span>smash?</span></h2></div><p>Escolha seus favoritos e monte um pedido do seu jeito.</p></div>
+<div class="filters" role="group" aria-label="Filtrar cardápio"><button type="button" class="filter active" data-filter="all" aria-pressed="true">Tudo</button><button type="button" class="filter" data-filter="burger" aria-pressed="false">Smash burgers</button><button type="button" class="filter" data-filter="side" aria-pressed="false">Acompanhamentos</button></div>
+<div class="products" id="products"></div>
+</section>
+<section id="sobre" class="about"><div class="wrap about-layout"><div class="about-image"><img src="assets/grill.jpg" alt="Smash burgers sendo preparados na chapa quente" loading="lazy"></div><div class="about-content"><p class="kicker">NOSSA CHAPA</p><h2>Simples.<br>Bem feito.<br><span>Sem enrolação.</span></h2><p>O segredo está nos detalhes: carne prensada na chapa, crosta dourada, queijo derretido e pão tostado na hora. Uma combinação direta ao ponto.</p><a class="btn light" href="#cardapio">Escolher meu smash</a></div></div></section>
+<section id="horarios" class="section wrap visit"><div><p class="kicker">HORÁRIOS</p><h2>Bateu a <span>fome?</span></h2><p>Confira nosso horário e monte seu pedido.</p><a href="#cardapio" class="btn primary">Montar pedido</a></div><div class="schedule"><h3>Funcionamento</h3><div><span>Segunda-feira</span><strong>Fechado</strong></div><div><span>Terça a quinta</span><strong>18h – 23h</strong></div><div><span>Sexta a domingo</span><strong>18h – 23h</strong></div></div></section>
+</main>
+<footer><div class="wrap footer-layout"><a class="logo" href="#inicio">PONTO<span>SMASH<span class="dot">.</span></span></a><p>© Ponto Smash Hamburgueria</p><a href="#inicio">Voltar ao topo</a></div></footer>
+<dialog id="cart-dialog"><div class="drawer-head"><div><p class="kicker">PONTO SMASH</p><h2>Seu pedido</h2></div><button class="close" id="cart-close" aria-label="Fechar pedido" type="button">×</button></div><div id="cart-items"></div><div class="cart-total"><span>Total estimado</span><strong id="cart-total">R$ 0,00</strong></div><label class="notes-label" for="notes">Observações (opcional)</label><textarea id="notes" placeholder="Ex.: sem cebola" rows="2"></textarea><button class="btn primary full" id="prepare" type="button">Preparar pedido</button><div id="order-result" hidden><p>Copie a mensagem para solicitar e confirmar seu pedido com a hamburgueria.</p><pre id="order-text"></pre><button class="btn full light" type="button" id="copy">Copiar mensagem</button><p id="copy-status" role="status"></p></div><p class="small-note">Nenhum pagamento ou envio é realizado por aqui.</p></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script></body></html>
