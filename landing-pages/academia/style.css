@@ -68,3 +68,41 @@ h2{letter-spacing:-.045em;line-height:1}
 .week-scale{color:#9f9c9d;border-left:1px solid #666;padding-left:9px}
 @media(max-width:1000px){.plan-offer{grid-template-columns:1fr;padding:22px 24px;gap:16px}.offer-cost{text-align:left}.offer-info{padding-top:25px}.week-day{padding:18px 11px 14px;min-height:165px}.week-hours{font-size:clamp(1rem,2.2vw,1.65rem)}.week-day-action{font-size:.72rem}}
 @media(max-width:720px){.plan-offer{padding:18px 13px;gap:13px}.offer-info h3{font-size:1.65rem}.offer-info p{font-size:.77rem;line-height:1.4;min-height:2.8em}.offer-info .plan-label{font-size:.58rem}.offer-cost .price{font-size:clamp(2rem,7vw,2.8rem)}.offer-cost .per-month{font-size:.68rem}.plan-offer .button{min-height:43px;padding:8px 4px;font-size:.75rem}.comparison-table thead th,.comparison-table thead th:not(.feature-head){padding:12px 8px;font-size:.81rem}.comparison-table .feature-head{width:34%}.week-section{padding:52px 0}.week-heading{text-align:left;margin-bottom:24px}.week-board{grid-template-columns:repeat(2,minmax(0,1fr))}.week-day{min-height:148px;border-bottom:1px solid #ffffff25;padding:14px}.week-day:nth-child(2n){border-right:0}.week-day:last-child{grid-column:1/-1;border-bottom:0;border-right:0}.week-hours{font-size:1.55rem;justify-content:flex-start;gap:8px}.week-day-name{font-size:1.08rem}.week-footer{flex-direction:column;align-items:start;gap:11px}.week-footer p{text-align:left}.week-day-action{font-size:.8rem}}
+
+/* Two self-contained plans, with the same features in the same order. */
+.membership-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.membership-card{display:flex;flex-direction:column;min-width:0;background:#faf9f6;border:1px solid var(--line);padding:clamp(24px,3.6vw,48px);position:relative;color:var(--ink)}
+.membership-card.featured{background:#252527;color:#fff;border-color:#252527;border-top:4px solid var(--red);padding-top:calc(clamp(24px,3.6vw,48px) - 3px)}
+.membership-top{position:relative;padding-top:25px;padding-bottom:25px;border-bottom:1px solid var(--line)}
+.membership-top .plan-label{position:absolute;top:0;left:0;margin:0;font-size:.7rem;white-space:nowrap;color:white}
+.membership-top h3{font:700 clamp(2.2rem,3.7vw,3.6rem)/1 Space,sans-serif;letter-spacing:-.06em;margin:8px 0 10px}
+.membership-top p{margin:0;color:var(--muted);font-size:1rem;min-height:3.1em}
+.membership-card.featured .membership-top p{color:#c9c7c7}
+.membership-card.featured .membership-top{border-color:#ffffff30}
+.membership-cost{margin-top:10px;display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px}
+.membership-cost .price{font-size:clamp(3rem,5.4vw,5rem);padding:0;white-space:nowrap}
+.membership-cost .price sup{font-size:.42em}
+.membership-cost .price small{font-size:.28em}
+.membership-cost .per-month{font-size:.85rem;margin:0}
+.membership-benefits{list-style:none;padding:12px 0 24px;margin:0;flex:1}
+.membership-benefits li{display:flex;gap:13px;align-items:center;border-bottom:1px solid #19191b13;min-height:51px;padding:12px 0;line-height:1.4}
+.membership-card.featured .membership-benefits li{border-color:#ffffff18}
+.membership-benefits li:last-child{border-bottom:0}
+.benefit-mark{flex:0 0 26px;width:26px;height:26px;display:grid;place-items:center;color:#ad3028;background:#dc302e12;font-weight:700;font-size:1rem}
+.membership-card.featured .benefit-mark{color:#ff8d83;background:#ff746824}
+.excluded{color:#777}
+.excluded .benefit-mark{background:transparent;color:#777}
+.membership-card>.button{width:100%;min-height:54px;margin-top:auto}
+/* Original image proportions, with a dedicated navigation rail. */
+.facility-gallery{display:grid;grid-template-columns:minmax(0,3.1fr) minmax(220px,1fr);gap:18px;align-items:stretch}
+.facility-gallery .gallery{height:auto;aspect-ratio:3/2;background:#1c1c1e}
+.facility-gallery .gallery>img{width:100%;height:100%;object-fit:contain;object-position:center}
+.facility-gallery .gallery-caption{width:auto;left:24px;right:24px;padding-bottom:22px}
+.facility-gallery .gallery-thumbs{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(4,1fr);gap:8px;padding:0}
+.facility-gallery .thumb{display:flex;align-items:center;gap:12px;padding:10px;border:1px solid #c9c8c4;border-left:3px solid transparent;background:#f1f0ed;opacity:1;min-width:0;color:#525252}
+.facility-gallery .thumb img{width:44%;height:auto;aspect-ratio:3/2;object-fit:cover;flex-shrink:0}
+.facility-gallery .thumb span{padding:0;font-size:.9rem}
+.facility-gallery .thumb.active{border-left-color:var(--red);border-color:var(--red);color:var(--ink);background:#fff}
+.facility-gallery .thumb:hover{background:#fff}
+@media(max-width:1000px){.facility-gallery{grid-template-columns:minmax(0,1fr) 210px;gap:10px}.facility-gallery .thumb{padding:7px;gap:8px}.facility-gallery .thumb span{font-size:.8rem}}
+@media(max-width:720px){.membership-grid{grid-template-columns:1fr;gap:16px}.membership-top{padding-top:22px}.membership-top p{min-height:0}.membership-cost .price{font-size:3.5rem}.membership-cost .per-month{font-size:.85rem}.membership-benefits li{min-height:47px;padding:10px 0}.facility-gallery{grid-template-columns:minmax(0,1fr);gap:10px}.facility-gallery .gallery-caption{left:12px;right:12px;padding-bottom:12px}.facility-gallery .gallery-caption strong{font-size:1.2rem}.facility-gallery .gallery-thumbs{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:7px}.facility-gallery .thumb{padding:6px;gap:7px}.facility-gallery .thumb span{font-size:.78rem}}

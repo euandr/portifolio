@@ -34,23 +34,17 @@
 <section class="plans light-section" id="planos">
   <div class="wrap">
     <div class="section-heading reveal"><div><p class="eyebrow">PLANOS</p><h2>O SEU TREINO.<br>AS SUAS ESCOLHAS.</h2></div><p>Compare os benefícios e encontre o plano que faz sentido para sua rotina.</p></div>
-    <div class="plan-table-wrap reveal">
-      <div class="plan-offers" aria-label="Escolha seu plano">
-        <div class="plan-offer"><div class="offer-info"><h3>Essencial</h3><p>Musculação, cardio e orientação.</p></div><div class="offer-cost"><span class="price"><small>R$</small>99<sup>,90</sup></span><span class="per-month">/mês · sem fidelidade</span></div><button class="button outline" data-visit data-plan="Essencial">Escolher Essencial</button></div>
-        <div class="plan-offer featured"><div class="offer-info"><span class="plan-label">MAIS COMPLETO</span><h3>Forja+</h3><p>Treinos, aulas coletivas e convidados.</p></div><div class="offer-cost"><span class="price"><small>R$</small>139<sup>,90</sup></span><span class="per-month">/mês · sem fidelidade</span></div><button class="button primary" data-visit data-plan="Forja+">Escolher Forja+</button></div>
-      </div>
-      <table class="plan-table comparison-table">
-        <caption class="sr-only">Comparação dos planos FORJA Fitness</caption>
-        <thead><tr><th scope="col" class="feature-head">Benefícios</th><th scope="col">Essencial</th><th scope="col" class="featured">Forja+</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Musculação e cardio</th><td><span class="check" aria-label="Incluído">✓</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
-          <tr><th scope="row">Orientação de instrutores</th><td><span class="check" aria-label="Incluído">✓</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
-          <tr><th scope="row">Horário livre</th><td><span class="check" aria-label="Incluído">✓</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
-          <tr><th scope="row">Aulas coletivas</th><td><span aria-label="Não incluído">—</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
-          <tr><th scope="row">Bike indoor e mobilidade</th><td><span aria-label="Não incluído">—</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
-          <tr><th scope="row">Convidado</th><td><span aria-label="Não incluído">—</span></td><td class="featured">2 visitas/mês</td></tr>
-        </tbody>
-      </table>
+    <div class="membership-grid reveal" aria-label="Compare os planos disponíveis">
+      <article class="membership-card" aria-label="Plano Essencial">
+        <div class="membership-top"><h3>Essencial</h3><p>Musculação, cardio e orientação.</p><div class="membership-cost"><span class="price"><small>R$</small>99<sup>,90</sup></span><span class="per-month">/mês · sem fidelidade</span></div></div>
+        <ul class="membership-benefits" aria-label="Benefícios do plano Essencial"><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Musculação e cardio<span class="sr-only"> — incluído</span></span></li><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Orientação de instrutores<span class="sr-only"> — incluído</span></span></li><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Horário livre<span class="sr-only"> — incluído</span></span></li><li class="excluded"><span class="benefit-mark" aria-hidden="true">—</span><span>Aulas coletivas<span class="sr-only"> — não incluído</span></span></li><li class="excluded"><span class="benefit-mark" aria-hidden="true">—</span><span>Bike indoor e mobilidade<span class="sr-only"> — não incluído</span></span></li><li class="excluded"><span class="benefit-mark" aria-hidden="true">—</span><span>Visitas para convidados<span class="sr-only"> — não incluído</span></span></li></ul>
+        <button class="button outline" data-visit data-plan="Essencial">Escolher Essencial</button>
+      </article>
+      <article class="membership-card featured" aria-label="Plano Forja+">
+        <div class="membership-top"><span class="plan-label">MAIS COMPLETO</span><h3>Forja+</h3><p>Mais modalidades e benefícios para treinar.</p><div class="membership-cost"><span class="price"><small>R$</small>139<sup>,90</sup></span><span class="per-month">/mês · sem fidelidade</span></div></div>
+        <ul class="membership-benefits" aria-label="Benefícios do plano Forja+"><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Musculação e cardio<span class="sr-only"> — incluído</span></span></li><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Orientação de instrutores<span class="sr-only"> — incluído</span></span></li><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Horário livre<span class="sr-only"> — incluído</span></span></li><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Aulas coletivas<span class="sr-only"> — incluído</span></span></li><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Bike indoor e mobilidade<span class="sr-only"> — incluído</span></span></li><li class="included"><span class="benefit-mark" aria-hidden="true">✓</span><span>Convidado · 2 visitas/mês<span class="sr-only"> — incluído</span></span></li></ul>
+        <button class="button primary" data-visit data-plan="Forja+">Escolher Forja+</button>
+      </article>
     </div>
     <p class="plan-note">Conheça as condições de cada plano na recepção. A escolha acima não realiza cobrança nem matrícula.</p>
   </div>
@@ -72,11 +66,11 @@
 </section>
 <section class="facility" id="estrutura">
   <div class="wrap facility-intro reveal"><p class="eyebrow">NOSSO ESPAÇO</p><h2>ESPAÇO PARA<br>O QUE TE MOVE.</h2><p>Ambientes projetados para diferentes formas de treino, com equipamentos de qualidade e uma equipe presente.</p></div>
-  <div class="gallery reveal" aria-label="Galeria da academia">
+  <div class="facility-gallery wrap reveal"><div class="gallery" aria-label="Galeria da academia">
     <img id="gallery-image" src="assets/weights.webp" alt="Área de musculação e pesos livres" loading="lazy">
     <div class="gallery-shade"></div><div class="gallery-caption"><strong id="gallery-title">Área de musculação</strong><div class="gallery-controls"><button id="gallery-prev" aria-label="Foto anterior">‹</button><span id="gallery-count" aria-live="polite">1 / 4</span><button id="gallery-next" aria-label="Próxima foto">›</button></div></div>
   </div>
-  <div class="gallery-thumbs wrap" role="group" aria-label="Selecionar foto da estrutura"><button class="thumb active" data-gallery="0" aria-pressed="true"><img src="assets/weights.webp" alt="" loading="lazy"><span>Musculação</span></button><button class="thumb" data-gallery="1" aria-pressed="false"><img src="assets/functional.webp" alt="" loading="lazy"><span>Funcional</span></button><button class="thumb" data-gallery="2" aria-pressed="false"><img src="assets/cycling.webp" alt="" loading="lazy"><span>Bike indoor</span></button><button class="thumb" data-gallery="3" aria-pressed="false"><img src="assets/mobility.webp" alt="" loading="lazy"><span>Mobilidade</span></button></div>
+  <div class="gallery-thumbs" role="group" aria-label="Selecionar foto da estrutura"><button class="thumb active" data-gallery="0" aria-pressed="true"><img src="assets/weights.webp" alt="" loading="lazy"><span>Musculação</span></button><button class="thumb" data-gallery="1" aria-pressed="false"><img src="assets/functional.webp" alt="" loading="lazy"><span>Funcional</span></button><button class="thumb" data-gallery="2" aria-pressed="false"><img src="assets/cycling.webp" alt="" loading="lazy"><span>Bike indoor</span></button><button class="thumb" data-gallery="3" aria-pressed="false"><img src="assets/mobility.webp" alt="" loading="lazy"><span>Mobilidade</span></button></div></div>
 </section>
 <section class="schedule-section week-section" id="horarios">
   <div class="wrap reveal">
