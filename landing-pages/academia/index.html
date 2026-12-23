@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="FORJA Fitness: musculação, aulas coletivas, mobilidade e uma estrutura feita para o seu movimento. Conheça os planos e planeje sua visita.">
+<meta name="theme-color" content="#141416"><title>FORJA Fitness | Movimento é força</title>
+<link rel="preload" href="assets/display.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/hero.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="site-header" id="header">
+  <div class="header-inner">
+    <a class="brand" href="#main" aria-label="FORJA Fitness, início"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>FORJA<span class="brand-sub">FITNESS</span></span></a>
+    <nav id="nav" aria-label="Navegação principal"><a href="#planos">Planos</a><a href="#modalidades">Modalidades</a><a href="#estrutura">Estrutura</a><a href="#horarios">Horários</a></nav>
+    <div class="header-actions"><button class="button top-button" data-visit>Conheça a Forja</button><button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero-bg" src="assets/hero.webp" alt="" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="hero-content wrap">
+    <p class="hero-eyebrow">ACADEMIA • MUSCULAÇÃO • AULAS COLETIVAS</p>
+    <h1 id="hero-title">MOVIMENTO<span>É FORÇA<span class="period">.</span></span></h1>
+    <div class="hero-bottom"><p>Seu espaço para se movimentar, aprender e evoluir. Treine com liberdade, orientação e uma equipe ao seu lado.</p><a class="button primary" href="#planos">Conheça os planos</a></div>
+  </div>
+  <div class="hero-accent" aria-hidden="true"></div>
+</section>
+<section class="quick-info" aria-label="Diferenciais da academia">
+  <div class="wrap info-layout"><span>ESTRUTURA COMPLETA</span><span>ORIENTAÇÃO PROFISSIONAL</span><span>TREINO NO SEU HORÁRIO</span></div>
+</section>
+<section class="plans light-section" id="planos">
+  <div class="wrap">
+    <div class="section-heading reveal"><div><p class="eyebrow">PLANOS</p><h2>O SEU TREINO.<br>AS SUAS ESCOLHAS.</h2></div><p>Compare os benefícios e encontre o plano que faz sentido para sua rotina.</p></div>
+    <div class="plan-table-wrap reveal">
+      <table class="plan-table">
+        <caption class="sr-only">Comparação dos planos FORJA Fitness</caption>
+        <thead><tr><th scope="col" class="feature-head">Benefícios</th><th scope="col"><span class="plan-name">Essencial</span><span class="price"><small>R$</small> 99<sup>,90</sup></span><span class="per-month">/mês · sem fidelidade</span><button class="button outline" data-visit data-plan="Essencial">Escolher Essencial</button></th><th scope="col" class="featured"><span class="plan-label">MAIS COMPLETO</span><span class="plan-name">Forja+</span><span class="price"><small>R$</small> 139<sup>,90</sup></span><span class="per-month">/mês · sem fidelidade</span><button class="button primary" data-visit data-plan="Forja+">Escolher Forja+</button></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Musculação e cardio</th><td><span class="check" aria-label="Incluído">✓</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
+          <tr><th scope="row">Orientação de instrutores</th><td><span class="check" aria-label="Incluído">✓</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
+          <tr><th scope="row">Horário livre</th><td><span class="check" aria-label="Incluído">✓</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
+          <tr><th scope="row">Aulas coletivas</th><td><span aria-label="Não incluído">—</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
+          <tr><th scope="row">Bike indoor e mobilidade</th><td><span aria-label="Não incluído">—</span></td><td class="featured"><span class="check" aria-label="Incluído">✓</span></td></tr>
+          <tr><th scope="row">Convidado</th><td><span aria-label="Não incluído">—</span></td><td class="featured">2 visitas/mês</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="plan-note">Conheça as condições de cada plano na recepção. A escolha acima não realiza cobrança nem matrícula.</p>
+  </div>
+</section>
+<section class="modalities dark-section" id="modalidades">
+  <div class="wrap">
+    <div class="section-heading reveal"><div><p class="eyebrow">MODALIDADES</p><h2>ENCONTRE O<br>SEU MOVIMENTO.</h2></div><p>Da primeira aula à sua rotina de treino, explore diferentes formas de se movimentar.</p></div>
+    <div class="mod-layout reveal">
+      <div class="mod-photo"><img id="mod-image" src="assets/weights.webp" alt="Área de musculação da FORJA Fitness" loading="lazy"><div class="mod-overlay"><h3 id="mod-title">MUSCULAÇÃO</h3><p id="mod-desc">Equipamentos variados e acompanhamento da equipe para treinar com confiança.</p></div></div>
+      <div class="mod-tabs" role="group" aria-label="Explorar modalidades">
+        <button class="mod-tab active" data-mode="weights" aria-pressed="true"><span>Musculação</span><span class="mod-symbol" aria-hidden="true">+</span></button>
+        <button class="mod-tab" data-mode="functional" aria-pressed="false"><span>Funcional</span><span class="mod-symbol" aria-hidden="true">+</span></button>
+        <button class="mod-tab" data-mode="cycling" aria-pressed="false"><span>Bike indoor</span><span class="mod-symbol" aria-hidden="true">+</span></button>
+        <button class="mod-tab" data-mode="mobility" aria-pressed="false"><span>Mobilidade</span><span class="mod-symbol" aria-hidden="true">+</span></button>
+        <button class="button primary mod-visit" data-visit>Conheça de perto</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="facility" id="estrutura">
+  <div class="wrap facility-intro reveal"><p class="eyebrow">NOSSO ESPAÇO</p><h2>ESPAÇO PARA<br>O QUE TE MOVE.</h2><p>Ambientes projetados para diferentes formas de treino, com equipamentos de qualidade e uma equipe presente.</p></div>
+  <div class="gallery reveal" aria-label="Galeria da academia">
+    <img id="gallery-image" src="assets/weights.webp" alt="Área de musculação e pesos livres" loading="lazy">
+    <div class="gallery-shade"></div><div class="gallery-caption"><strong id="gallery-title">Área de musculação</strong><div class="gallery-controls"><button id="gallery-prev" aria-label="Foto anterior">‹</button><span id="gallery-count" aria-live="polite">1 / 4</span><button id="gallery-next" aria-label="Próxima foto">›</button></div></div>
+  </div>
+  <div class="gallery-thumbs wrap" role="group" aria-label="Selecionar foto da estrutura"><button class="thumb active" data-gallery="0" aria-pressed="true"><img src="assets/weights.webp" alt="" loading="lazy"><span>Musculação</span></button><button class="thumb" data-gallery="1" aria-pressed="false"><img src="assets/functional.webp" alt="" loading="lazy"><span>Funcional</span></button><button class="thumb" data-gallery="2" aria-pressed="false"><img src="assets/cycling.webp" alt="" loading="lazy"><span>Bike indoor</span></button><button class="thumb" data-gallery="3" aria-pressed="false"><img src="assets/mobility.webp" alt="" loading="lazy"><span>Mobilidade</span></button></div>
+</section>
+<section class="schedule-section light-section" id="horarios">
+  <div class="wrap schedule-layout reveal"><div><p class="eyebrow">HORÁRIOS</p><h2>NO TEMPO<br>QUE É SEU.</h2><p>Escolha o melhor momento para conhecer a Forja.</p><button class="button primary" data-visit>Planejar uma visita</button></div><div class="schedule-table"><h3>Funcionamento</h3><dl><div><dt>Segunda a sexta</dt><dd>05h – 23h</dd></div><div><dt>Sábado</dt><dd>07h – 18h</dd></div><div><dt>Domingo e feriados</dt><dd>08h – 13h</dd></div></dl><p>Consulte a disponibilidade de aulas coletivas na recepção.</p></div></div>
+</section>
+<section class="faq dark-section" id="faq"><div class="wrap faq-layout reveal"><div><p class="eyebrow">DÚVIDAS</p><h2>ANTES DO<br>PRIMEIRO TREINO.</h2></div><div class="faq-list"><details><summary>Posso conhecer a academia antes de me matricular?</summary><p>Sim. Planeje uma visita para conhecer os espaços e conversar com nossa equipe na recepção.</p></details><details><summary>Preciso ter experiência para começar?</summary><p>Não. Você pode começar no seu ritmo, com orientação da equipe de instrutores.</p></details><details><summary>O que está incluso no plano Forja+?</summary><p>Musculação, cardio, orientação profissional, aulas coletivas, bike indoor, mobilidade e duas visitas mensais para convidados.</p></details><details><summary>Os planos têm fidelidade?</summary><p>Os dois planos apresentados são mensais, sem fidelidade. Confirme as condições completas na recepção.</p></details></div></div></section>
+<section class="closing"><div class="wrap closing-inner reveal"><h2>FAÇA DA FORJA<br>O SEU ESPAÇO.</h2><button class="button white-button" data-visit>Conheça a Forja</button></div></section>
+</main>
+<footer><div class="wrap footer-layout"><a class="brand" href="#main" aria-label="FORJA Fitness, início"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>FORJA<span class="brand-sub">FITNESS</span></span></a><nav aria-label="Links do rodapé"><a href="#planos">Planos</a><a href="#modalidades">Modalidades</a><a href="#estrutura">Estrutura</a><a href="#horarios">Horários</a></nav><p>© FORJA Fitness</p></div></footer>
+<dialog id="visit-dialog" aria-labelledby="visit-title"><div class="dialog-heading"><div><p class="eyebrow">VISITA À FORJA</p><h2 id="visit-title">Planeje sua visita.</h2></div><button class="close-btn" aria-label="Fechar" autofocus>×</button></div><p id="visit-plan" hidden></p><p>Selecione um dia e horário para conhecer nosso espaço.</p><form id="visit-form"><label for="visit-day">Dia da semana</label><select id="visit-day" required><option value="">Selecione</option><option value="Segunda a sexta">Segunda a sexta</option><option value="Sábado">Sábado</option><option value="Domingo">Domingo</option></select><label for="visit-time">Horário de visita</label><select id="visit-time" required disabled><option value="">Escolha o dia</option></select><button class="button primary" type="submit">Preparar minha visita</button></form><div id="visit-result" role="status" hidden></div><p class="dialog-note">A visita não é reservada automaticamente. Confirme o horário com a recepção.</p></dialog>
+<script src="script.js"></script>
+</body></html>
